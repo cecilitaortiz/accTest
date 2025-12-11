@@ -5,15 +5,9 @@ from todo_list import ToDoList
 def step_empty_list(context):
     context.todo = ToDoList()
 
-@given('the to-do list contains tasks:')
-def step_preload_tasks(context):
-    context.todo = ToDoList()
-    for row in context.table:
-        title = row["Task"]
-        context.todo.add_task(title)
 
 @given('the to-do list contains tasks:')
-def step_preload_tasks_status(context):
+def step_preload_tasks(context):
     context.todo = ToDoList()
     for row in context.table:
         title = row["Task"]
